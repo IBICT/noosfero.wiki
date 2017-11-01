@@ -9,3 +9,6 @@ Repositório do novo frontend Angular2:
 Repositório de temas:
 * https://gitlab.com/noosfero-themes/juventude
 * https://gitlab.com/noosfero-themes/new-participa-theme
+
+Receitas do capistrano:
+* https://gitlab.com/noosferogov/capistrano
