@@ -1,9 +1,9 @@
 ## Código fonte do Noosfero, Juventude.gov.br, Participa.br e temas
 
-Repositório do Noosfero utilizado em produção no Participa.br e Juventude.gov.br:
+Repositório do Noosfero utilizado em produção:
 * https://gitlab.com/noosferogov/noosfero
 
-Repositório do novo frontend Angular2:
+Repositório do frontend Angular:
 * https://gitlab.com/noosfero-themes/angular-theme
 
 Repositório de temas:
