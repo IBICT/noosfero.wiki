@@ -1,5 +1,8 @@
 ## Código fonte do Noosfero, Juventude.gov.br, Participa.br e temas
 
+Repositório oficial do Noosfero:
+* https://gitlab.com/noosfero/noosfero
+
 Repositório do Noosfero utilizado em produção:
 * https://gitlab.com/noosferogov/noosfero
 
