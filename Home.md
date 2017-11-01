@@ -3,7 +3,7 @@
 Repositório oficial do Noosfero:
 * https://gitlab.com/noosfero/noosfero
 
-Repositório do Noosfero utilizado em produção:
+Repositório do Noosfero utilizado em produção no Participa/Juventude:
 * https://gitlab.com/noosferogov/noosfero
 
 Repositório do frontend Angular:
