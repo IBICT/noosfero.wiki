@@ -1,5 +1,3 @@
-# Reunião 22 de Novembro de 2017
-
 Início: 10h <br/>
 Fim: 12h <br/>
 Participantes: Cíntia, Milton, Joenio, Maxwell, Lucilia, Fabio, Caio
