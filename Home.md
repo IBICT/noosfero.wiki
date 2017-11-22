@@ -15,3 +15,7 @@ Repositório de temas:
 
 Receitas do capistrano:
 * https://gitlab.com/noosferogov/capistrano
+
+## Reuniões
+
+* [[Reunião de 22 Novembro de 2017]]
