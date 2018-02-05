@@ -40,5 +40,10 @@
     
     rake db:migrate
 
+# Testes
+
+    # Testa os testes funcionais e unitario de todos os plugins e geral do Noosfero
+    
+    rake test:all
 
 
