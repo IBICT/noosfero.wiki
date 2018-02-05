@@ -1,0 +1,44 @@
+            
+# ######################
+# # Comandos Noosfero ##
+# ######################
+
+
+# Comandos que iniciam o servidor
+
+    # Opcao default de iniciar servidor do proprio rails
+
+    rails s
+    rails server
+
+    # Melhor opcao para iniciar o server nele tambem limpa caches internos
+
+    ./script/development
+
+
+# Alterar um tema:
+    
+    # Script para alterar um tema, possui algumas falhas
+
+    ./script/change-theme
+
+    # Usado com o console do rails, mais confiavel que o change-theme
+    
+    rails console
+    e = Environment.default
+    e.theme = "juventude"
+
+    
+# Criar Tabelas banco
+
+    # Comando para popular o banco pela
+    # primeira vez atraves do arquivo database.yml
+
+    rake db:schema:load
+
+    # Comando utilizado para popular tabelas do banco e migrar novas tabelas
+    
+    rake db:migrate
+
+
+
