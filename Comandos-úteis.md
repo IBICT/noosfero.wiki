@@ -27,6 +27,7 @@
     rails console
     e = Environment.default
     e.theme = "juventude"
+    e.save
 
     
 # Criar Tabelas banco
