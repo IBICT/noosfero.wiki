@@ -35,6 +35,16 @@
     e.theme = "juventude"
     e.save
 
+# Plugins
+
+    # Listar plugins e verificar se está habilitado
+
+    ./script/noosfero-plugins status
+
+    # Habilitar plugin
+
+    ./script/noosfero-plugins enable <nome_plugin>
+
     
 # Criar Tabelas banco
 
