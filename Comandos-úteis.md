@@ -18,6 +18,11 @@
 
 # Alterar um tema:
     
+    # Incluir tema do juventude
+    cd ./public/designs/themes/
+    git clone https://gitlab.com/noosfero-themes/juventude.git
+
+
     # Script para alterar um tema, possui algumas falhas
 
     ./script/change-theme
