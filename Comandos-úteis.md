@@ -47,7 +47,11 @@
     bundle install
     cd -
     ./script/noosfero-plugins enable <nome_plugin>
+    
 
+    # Habilitar no portal (tem que regarregar no servidor)
+
+    http://localhost:3000/admin/plugins
     
 # Criar Tabelas banco:
 
