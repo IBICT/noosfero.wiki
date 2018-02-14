@@ -35,7 +35,7 @@
     e.theme = "juventude"
     e.save
 
-# Plugins
+# Plugins:
 
     # Listar plugins e verificar se está habilitado
 
@@ -43,10 +43,13 @@
 
     # Habilitar plugin
 
+    cd ./plugins/<nome_plugin>/
+    bundle install
+    cd -
     ./script/noosfero-plugins enable <nome_plugin>
 
     
-# Criar Tabelas banco
+# Criar Tabelas banco:
 
     # Comando para popular o banco pela
     # primeira vez atraves do arquivo database.yml
