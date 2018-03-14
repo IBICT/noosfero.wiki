@@ -11,10 +11,17 @@
     rails s
     rails server
 
-    # Melhor opcao para iniciar o server nele tambem limpa caches internos
+    # Melhor opcao para iniciar o server nele tambem limpa caches internos (Consome mais memória RAM)
 
     ./script/development
 
+
+    # Por padrão o servidor roda na porta 3000
+    # Se estiver utilizando uma máquina virtual verifique o ip da máquina
+    # e verifique se voce está na mesma rede para acessar no browser
+
+    http://localhost:3000/
+    http://<ip-da-maquina-virtual>:3000/
 
 # Alterar um tema:
     
@@ -34,6 +41,11 @@
     e = Environment.default
     e.theme = "juventude"
     e.save
+    exit
+
+    # Voltar ao tema padrão (repetir passos acima)
+
+    e.theme = "default"
 
 # Plugins:
 
