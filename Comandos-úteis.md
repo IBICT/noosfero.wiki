@@ -11,7 +11,8 @@
     rails s
     rails server
 
-    # Melhor opcao para iniciar o server nele tambem limpa caches internos (Consome mais memória RAM)
+    # Melhor opcao para iniciar o server nele tambem limpa 
+    # caches internos (Consome mais memória RAM)
 
     ./script/development
 
