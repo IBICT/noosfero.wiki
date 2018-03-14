@@ -4,7 +4,7 @@
 # ######################
 
 
-# Comandos que iniciam o servidor
+# Comandos que iniciam o servidor:
 
     # Opcao default de iniciar servidor do proprio rails
 
