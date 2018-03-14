@@ -2,26 +2,26 @@
 # # Processo de contribuição do projeto  ##
 # #########################################
 
-# Conta GitLab
+# Conta GitLab:
 
-    # Criar um repositorio no gitlab - https://gitlab.com
+    # Criar um conta no gitlab - https://gitlab.com
 
+    # Logado no Gitlab voce entra no projeto e
+    # faz um fork - https://gitlab.com/noosfero/noosfero
 
-    Lá dentro do Gitlab logado voce entra no projeto - https://gitlab.com/noosfero/noosfero
+    # A partir desse momento você irá fazer um clone do
+    # repositório
 
+    git clone https://gitlab.com/<seu_usuario>/noosfero.git
 
-    A partir desse momento você irá clonar o repositório
-
-
-    git clone https://gitlab.com/<seu_usuario>/noosfero
-
-
-    git config user.email "<usuario-git>@<provedor-email>"
-
+    # Projeto clonado, configurar seu usuario e senha gitlab
+    git config user.email "<usuario-gitlab>@<provedor-email>"
     git config user.name "<Nome>"
 
+# Atualizar fork:
 
-    # Esse comando vai incluir o repositorio official do noosfero e vai atualizar seu fork
+    # Esse comando vai incluir o repositorio official do noosfero 
+    #e vai atualizar seu fork
 
     
 
