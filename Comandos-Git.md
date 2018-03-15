@@ -23,58 +23,38 @@
     # Esse comando vai incluir o repositorio official do noosfero 
     #e vai atualizar seu fork
 
-    
-
     git remote add upstream https://gitlab.com/noosfero/noosfero.git
-
-    
-
     git fetch upstream
 
-    
+    # Vai pegar o que tiver no repositorio oficial e jogar na sua master
 
     git pull upstream master
 
+    # Vai jogar no seu gitlab o seu repositorio atualizado com o oficial
 
     git push origin
 
-    
+# Desenvolvimento da solução:   
 
-    # Com dados atualizados voce pode desenvolver a solucao
-
-    
+    # Com dados atualizados voce pode desenvolver a solucao    
+    # Comando abaixo cria uma branch com o nome que voce vai dar para a solução
 
     git checkout -b <nome_da_correcao>
-
-    
-
     # Ex.: git checkout -b fix-button-bar
 
-    
-
-    # Depois que estiver tudo ok pronto para subir
-
-    # atualize o fork faça o merge se precisar e
-
-    # adicione os arquivos
-
-    
-
-    
+    # Depois de desenvolvido e vai estar pronto para subir
+    # adicione os arquivos na branch de solução
 
     git add <arquivos>
 
-    
+    # Atualize o fork, faça o merge/rebase e finalize
+    # as modificações informando o que foi alterado    
 
     git commit -m "Mensagem"
 
-    
+    # Agora vamos enviar para o seu repositorio do gitlab
 
-    Agora vamos enviar para o remoto
+    git push origin <branch-da-correcao>
 
-    
-
-    git push
-
-
-    Dentro do git lab ele permite voce fazer o merge lá dentro só ir em frente
+    # Dentro do git lab ele permite voce fazer o merge request lá 
+    # dentro da ferramenta só ir em frente e esperar tudo dar tudo ok. ;)
