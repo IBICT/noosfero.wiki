@@ -83,4 +83,7 @@
     
     rake test:all
 
-
+# Deletas blocos inseridos
+    $ rails console
+    > class.destory_all
+       EX: CustomFormsPlugin::SurveyBlock.destroy_all
