@@ -60,5 +60,5 @@
     # dentro da ferramenta só ir em frente e esperar tudo dar tudo ok. ;)
 
 # Resolvendo problema do locahost noosfero:
-   # rails console
-   # Environment.default.domains << Domain.new(:name => 'ip do container')
+   rails console
+   Environment.default.domains << Domain.new(:name => 'ip do container')
