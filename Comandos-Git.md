@@ -59,6 +59,17 @@
     # Dentro do git lab ele permite voce fazer o merge request lá 
     # dentro da ferramenta só ir em frente e esperar tudo dar tudo ok. ;)
 
+    # Ao invés de mandar diretamente para o master, é interessante fazer um merge! Entao:
+      # Faça o git clone na sua maquina do repositório oficial;
+      # Crie um fork desse repositório na sua conta;
+      # Crie um novo remote com o endereço do repositório que foi feito o fork: 
+  
+      git remote add "nome" "link do repositorio"
+      # Ex: git remote add meurepositorio https://gitlab.com/noosfero/noosfero.git
+
+      # Faça o push para para o remote criado.
+      # Vá a sua pagina e faça o merge!
+
 # Resolvendo problema do locahost noosfero:   
 
     # Dentro do seu container digite:
