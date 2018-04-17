@@ -79,9 +79,17 @@
 
 # Testes
 
-    # Testa os testes funcionais e unitario de todos os plugins e geral do Noosfero
-    
+    # Testa todos os testes funcionais e unitario de todos os plugins e geral do Noosfero
     rake test:all
+
+    # Testa todos os testes funcionais e unitario de um determinado plugin do Noosfero
+    rake test:noosfero_plugins:nomePlugin
+    # EX: rake test:noosfero_plugins:custom_forms
+
+    # Testa um determinado tipo (units/functionals/integration) de plugin de um determinado plugin do Noosfero
+    rake test:noosfero_plugins:nomePlugin:tipo
+    # EX: rake test:noosfero_plugins:custom_forms:units
+
 
 # Deletar blocos inseridos
     $ rails console
