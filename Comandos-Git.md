@@ -58,3 +58,7 @@
 
     # Dentro do git lab ele permite voce fazer o merge request lá 
     # dentro da ferramenta só ir em frente e esperar tudo dar tudo ok. ;)
+
+# resolvendo problema do locahost noosfero:
+rails console
+Environment.default.domains << Domain.new(:name => 'ip do container')
