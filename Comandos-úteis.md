@@ -67,6 +67,8 @@
     http://localhost:3000/admin/plugins
     
 # Criar Tabelas banco:
+    # 
+    ./script/sample-data
 
     # Comando para popular o banco pela
     # primeira vez atraves do arquivo database.yml
