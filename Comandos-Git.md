@@ -69,11 +69,3 @@
 
       # Faça o push para para o remote criado.
       # Vá a sua pagina e faça o merge!
-
-# Resolvendo problema do locahost noosfero:   
-
-    # Dentro do seu container digite:
-    rails console
-
-    # No rails console sete o ip do seu container como default:
-    Environment.default.domains << Domain.new(:name => 'ip do container')
