@@ -53,10 +53,13 @@
     # Baixar o tema
     git clone https://gitlab.com/noosfero-themes/angular-theme.git
 
-    # Instalar nodejs e npm
+    # Instalar nodejs
     curl -sL https://deb.nodesource.com/setup_8.x | sudo -E bash -
     sudo apt-get install -y nodejs
-    sudo apt install npm
+
+    # Instalar npm
+    sudo apt install npm ( caso não tenha o npm )
+    npm install ( para instalar as dependências )
 
     # Gerar arquivos do tema ( deve estar dentro da pasta 'angular-theme' )
     npm run build
