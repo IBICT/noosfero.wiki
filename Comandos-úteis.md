@@ -48,6 +48,26 @@
 
     e.theme = "default"
 
+# Tema do angular
+
+    # Baixar o tema
+    git clone https://gitlab.com/noosfero-themes/angular-theme.git
+
+    # Instalar nodejs e npm
+    curl -sL https://deb.nodesource.com/setup_8.x | sudo -E bash -
+    sudo apt-get install -y nodejs
+    sudo apt install npm
+
+    # Gerar arquivos do tema ( deve estar dentro da pasta 'angular-theme' )
+    npm run build
+    npm run build-all
+
+    # Copiar o tema gerado( angular-participa-consulta )  
+    # na pasta 'angular-theme/dist' para o public/design/themes
+
+    # Mudar o tema usando o Environment
+    e.theme = 'angular-participa-consulta'
+
 # Plugins:
 
     # Listar plugins e verificar se está habilitado
@@ -97,3 +117,11 @@
     $ rails console
     > class.destory_all
        EX: CustomFormsPlugin::SurveyBlock.destroy_all
+
+# Resolvendo problema do locahost noosfero:   
+
+    # Dentro do seu container digite:
+    rails console
+
+    # No rails console sete o ip do seu container como default:
+    Environment.default.domains << Domain.new(:name => 'ip do container')
